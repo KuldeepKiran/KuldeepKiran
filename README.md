@@ -173,4 +173,14 @@ I'm always interested in connecting with developers, software engineers, technol
 
 ---
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KuldeepKiran&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KuldeepKiran&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
 ⭐ *Learning continuously, building meaningful projects, and growing as a software engineer.*
+
